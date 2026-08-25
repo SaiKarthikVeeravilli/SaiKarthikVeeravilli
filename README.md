@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi 👋, I'm Karthik
 
-<!--
-**SaiKarthikVeeravilli/SaiKarthikVeeravilli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B-Tech Student | Java & DSA | MERN Stack Developer
 
-Here are some ideas to get you started:
+I enjoy building full-stack web applications and improving my problem-solving skills through Data Structures and Algorithms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently focused on developing real-world projects, improving my Java, DSA, React, Node.js, Express.js, and MongoDB skills, and preparing for software development opportunities.
+
+## 🛠️ Tech Stack
+
+### Languages
+- Java
+- JavaScript
+
+### Frontend
+- HTML
+- CSS
+- React.js
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- -My SQL
+
+### Tools & Version Control
+- Git
+- GitHub
+- VS Code
+
+## 🚀 Projects
+
+### Placement Management System
+
+A full-stack web application designed to manage the college placement process, including student profiles, job opportunities, eligibility checking, and applications.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB
+
+**Status:** 🚧 In Development
