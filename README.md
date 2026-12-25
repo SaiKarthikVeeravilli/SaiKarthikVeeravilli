@@ -61,7 +61,7 @@ A full-stack placement management platform designed to streamline the college pl
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
-- [Source Code](ADD_REPOSITORY_URL)
+- [Source Code](https://github.com/SaiKarthikVeeravilli/PlacementManagementSystem)
 - [Live Demo](ADD_LIVE_DEMO_URL)
 
 ### 2. Personal Expense Tracker
