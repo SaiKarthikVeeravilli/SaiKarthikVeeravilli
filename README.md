@@ -114,10 +114,9 @@ A Java-based application for managing student information and authentication.
 
 ## 🔗 Coding Profiles
 
-- **GitHub:** https://github.com/SaiKarthikVeeravilli
-- **LeetCode:** https://leetcode.com/u/Sai_Karthik_Veeravilli/
-- **LinkedIn:** https://www.linkedin.com/in/s-t-sai-karthik-veeravilli-0416123b1/
-
+- **GitHub:** [My GitHub Profile](https://github.com/SaiKarthikVeeravilli)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Sai_Karthik_Veeravilli/)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/s-t-sai-karthik-veeravilli-0416123b1/)
 ---
 
 *Always learning, building and improving.* 🚀
