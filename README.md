@@ -116,7 +116,7 @@ A Java-based application for managing student information and authentication.
 
 - **GitHub:** https://github.com/SaiKarthikVeeravilli
 - **LeetCode:** https://leetcode.com/u/Sai_Karthik_Veeravilli/
-- **LinkedIn:** [ADD_YOUR_LINKEDIN_URL](https://www.linkedin.com/in/s-t-sai-karthik-veeravilli-0416123b1/)
+- **LinkedIn:** https://www.linkedin.com/in/s-t-sai-karthik-veeravilli-0416123b1/
 
 ---
 
