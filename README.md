@@ -62,7 +62,7 @@ A full-stack placement management platform designed to streamline the college pl
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
 - [Source Code](https://github.com/SaiKarthikVeeravilli/PlacementManagementSystem)
-- [Live Demo](ADD_LIVE_DEMO_URL)
+- [Live Demo](https://placement-management-system-gamma.vercel.app/)
 
 ### 2. Personal Expense Tracker
 
