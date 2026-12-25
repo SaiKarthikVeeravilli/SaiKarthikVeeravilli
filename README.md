@@ -1,88 +1,123 @@
-# Hi 👋, I'm Karthik
+# Hi, I'm Karthik Veeravilli 👋
 
-B.Tech Student | Java & DSA | MERN Stack Developer
+### Full Stack Developer | B.Tech Student | Java & DSA
 
-I enjoy building full-stack web applications and improving my problem-solving skills through Data Structures and Algorithms.
+I'm a B.Tech student passionate about building full-stack web applications and solving real-world problems through software development.
 
-I'm currently focused on developing real-world projects, improving my Java, DSA, React, Node.js, Express.js, and MongoDB skills, and preparing for software development opportunities.
+I have hands-on experience with the MERN stack, REST APIs, authentication systems and database-driven applications.
 
-## 🛠️ Tech Stack
+Currently, I'm focusing on strengthening my full-stack development skills, Core Java, Data Structures & Algorithms and building practical projects.
 
-### Languages
+---
+
+## 🚀 Technical Skills
+
+**Programming Languages**
 - Java
 - JavaScript
+- Python
 
-### Frontend
-- HTML
-- CSS
+**Frontend Development**
+- HTML5
+- CSS3
 - React.js
 
-### Backend
+**Backend Development**
 - Node.js
 - Express.js
+- REST APIs
 
-### Database
+**Databases**
 - MongoDB
 - MySQL
 
-### Tools & Version Control
+**Authentication & Security**
+- JWT Authentication
+- HTTP-only Cookies
+- bcrypt
+
+**Tools**
 - Git
 - GitHub
 - VS Code
 
-## 🚀 Projects
+---
 
-### 🎓 Placement Management System
+## 💻 Featured Projects
 
-A full-stack web application designed to streamline the college placement process for students and administrators.
+### 1. Placement Management System
 
-**Key Features:**
+A full-stack placement management platform designed to streamline the college placement process for students and administrators.
+
+**Key Features**
+- Student and admin authentication
+- Role-based access control
 - Student profile management
-- Job opportunity management
-- Job eligibility checking based on CGPA, backlogs, and branch
-- Job application management
-- Student and admin roles
-- Dashboard for managing placement activities
+- Resume upload and management
+- Job search and filtering
+- Eligibility validation
+- Application tracking
+- Placement dashboard and statistics
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
-**Status:** 🚧 In Development
+- [Source Code](ADD_REPOSITORY_URL)
+- [Live Demo](ADD_LIVE_DEMO_URL)
 
-### 💰 Expense Tracker
+### 2. Personal Expense Tracker
 
-A full-stack web application for managing personal income and expenses and monitoring financial activity.
+A full-stack application for managing personal income and expenses.
 
-**Key Features:**
+**Key Features**
 - User authentication
-- Add, edit, and delete transactions
-- Income and expense tracking
-- Financial summary and balance calculation
-- Transaction filtering
+- Income and expense management
+- Transaction categorization
+- Monthly expense tracking
+- Dashboard summaries
+- Secure password hashing
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
-**Status:** ✅ Completed
+- [Source Code](ADD_REPOSITORY_URL)
+- [Live Demo](ADD_LIVE_DEMO_URL)
+
+### 3. Student Management System
+
+A Java-based application for managing student information and authentication.
+
+**Tech Stack:** Java
+
+- [Source Code](ADD_REPOSITORY_URL)
+
+---
 
 ## 📚 Currently Learning
 
-- Data Structures & Algorithms using Java
-- Advanced Java
-- React.js
-- Node.js & Express.js
-- MongoDB
-- REST APIs
-- Git & GitHub
-- Full-Stack Web Development
+- Core Java
+- Data Structures & Algorithms
+- Advanced JavaScript
+- React.js and Node.js
+- Full Stack Application Development
+- AI Application Development
 
-## 🎯 Goals
+---
 
-- Strengthen problem-solving and DSA skills
-- Build real-world full-stack projects
-- Improve backend development skills
-- Prepare for software development placements
+## 🎯 Current Goals
 
-## 💻 Coding Profiles
+- Strengthen problem-solving and DSA skills.
+- Build production-style full-stack applications.
+- Improve backend development and database design.
+- Learn modern development tools and technologies.
+- Prepare for software development internships and placements.
 
-- **LeetCode:** [Sai Karthik Veeravilli](https://leetcode.com/u/Sai_Karthik_Veeravilli/)
-- **GitHub:** [Sai Karthik Veeravilli](https://github.com/SaiKarthikVeeravilli)
-- **LinkedIn:** [Sai Karthik Veeravilli](https://www.linkedin.com/in/s-t-sai-karthik-veeravilli-0416123b1/)
+---
+
+## 🔗 Coding Profiles
+
+- **GitHub:** https://github.com/SaiKarthikVeeravilli
+- **LeetCode:** https://leetcode.com/u/Sai_Karthik_Veeravilli/
+- **LinkedIn:** ADD_YOUR_LINKEDIN_URL
+
+---
+
+*Always learning, building and improving.* 🚀
